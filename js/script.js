@@ -1,3 +1,4 @@
+// Handles quiz question rendering and scoring logic
 const questionsBank = {
     "class1": {
         "technology": [
