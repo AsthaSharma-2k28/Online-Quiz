@@ -6,7 +6,7 @@ function validateSignUpInputCredentials() {
   let password = document.getElementById("signup-password").value;
   let confirmpassword = document.getElementById("signup-confirm-password").value;
 
-  let nameErr = emailErr = passwordErr = confirmPasswordErr = true;
+  let nameErr = emailErr = password = confirmpassword = true;
 
   // Validate username
   if (username === "") {
