@@ -1,5 +1,3 @@
-
-
 function validateSignUpInputCredentials() {
   let username = document.getElementById("signup-fullname").value;
   let email = document.getElementById("signup-email").value;
