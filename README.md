@@ -1,4 +1,3 @@
-@"
 # 🧠 Online Quiz Application
 
 An interactive web-based quiz platform built using **HTML, CSS, and JavaScript**.  
@@ -82,4 +81,3 @@ Astha Sharma
 Computer Science Engineering Student
 
 GitHub: https://github.com/AsthaSharma-2k28
-"@ | Out-File README.md
